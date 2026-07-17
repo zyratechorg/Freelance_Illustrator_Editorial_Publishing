@@ -65,9 +65,11 @@
             z-index: 10;
         }
 
-        .pricing-card:hover {
-            transform: translateY(-10px);
-            border-color: var(--accent-blue);
+        @media (hover: hover) {
+            .pricing-card:hover {
+                transform: translateY(-10px);
+                border-color: var(--accent-blue);
+            }
         }
 
         .price-tag {
@@ -130,10 +132,12 @@
             margin-top: auto;
         }
 
-        .pricing-extra-card:hover {
-            transform: translateY(-8px);
-            border-color: var(--accent-blue);
-            box-shadow: var(--neon-glow);
+        @media (hover: hover) {
+            .pricing-extra-card:hover {
+                transform: translateY(-8px);
+                border-color: var(--accent-blue);
+                box-shadow: var(--neon-glow);
+            }
         }
 
         .pricing-cta-box {
@@ -165,11 +169,13 @@
             padding-inline: 15px !important;
         }
 
-        .pricing-card .btn-outline-info:hover {
-            background: var(--accent-blue);
-            color: #fff;
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+        @media (hover: hover) {
+            .pricing-card .btn-outline-info:hover {
+                background: var(--accent-blue);
+                color: #fff;
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+            }
         }
 
         .pricing-hero-media {
@@ -235,6 +241,13 @@
                 background: transparent;
             }
         }
+
+        .navbar {
+            position: fixed !important;
+            top: 0 !important;
+            width: 100% !important;
+            z-index: 1066 !important;
+        }
     </style>
 </head>
 
@@ -280,6 +293,7 @@
                     <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
                     <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
                 <div class="navbar-nav align-items-center gap-2 navbar-mobile-actions">
                     

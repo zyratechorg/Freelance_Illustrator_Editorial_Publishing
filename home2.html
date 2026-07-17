@@ -44,6 +44,58 @@
             z-index: -1;
         }
 
+        .hero2-cta-group .hero2-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.1;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: var(--transition-smooth);
+        }
+
+        .hero2-cta-group .hero2-btn-primary {
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            color: #fff;
+            border: 1px solid transparent;
+        }
+
+        .hero2-cta-group .hero2-btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.3);
+            filter: brightness(1.1);
+            color: #fff;
+        }
+
+        .hero2-cta-group .hero2-btn-outline {
+            background: transparent;
+            color: var(--accent-blue);
+            border: 1px solid var(--accent-blue);
+        }
+
+        .hero2-cta-group .hero2-btn-outline:hover {
+            background: var(--accent-blue);
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2);
+        }
+
+        [data-theme="dark"] .hero2-cta-group .hero2-btn-outline {
+            color: #fff;
+            border-color: rgba(255, 255, 255, 0.6);
+        }
+
+        [data-theme="dark"] .hero2-cta-group .hero2-btn-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: #fff;
+        }
+
         .showcase-card {
             background: var(--glass-bg);
             backdrop-filter: blur(15px);
@@ -270,6 +322,12 @@
             }
         }
 
+        @media (max-width: 768px) {
+            .navbar {
+                margin-top: -8px !important;
+            }
+        }
+
         @media (max-width: 767px) {
             .home2-block {
                 margin-top: 0;
@@ -376,6 +434,7 @@
                     <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                 </ul>
                 <div class="navbar-nav align-items-center gap-2 navbar-mobile-actions">
                     
@@ -391,12 +450,12 @@
     </nav>
 
     <!-- Hero Section 2 (Centered Content) -->
-    <section class="hero-section-2" style="--hero-bg: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk5DokV4uGxGXfeIuE_9R3HBb9rtV_enjBwC-2hCU-CWzkPRn5xVe80-2E&s=10');">
+    <section class="hero-section-2" style="--hero-bg: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1600&fit=crop');">
         <div class="hero-glow-2"></div>
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-9 text-center">
-                    <span class="badge bg-info text-dark rounded-pill px-4 py-2 mb-4">Bespoke Editorial Graphics</span>
+                    <span class="badge bg-info text-dark rounded-pill px-4 py-2 mb-4" style="font-size: 1.1rem; letter-spacing: 0.5px;">Bespoke Editorial Graphics</span>
                     <h1 class="display-1 fw-bold mb-4">
                         Visual Metaphors <br><span class="text-info">Illustrated.</span>
                     </h1>
@@ -458,10 +517,10 @@
             </div>
             <div class="row g-4">
                 <div class="col-lg-4">
-                    <div class="testimonial-card">
+                    <div class="testimonial-card h-100 d-flex flex-column">
                         <i class="bi bi-quote quote-icon"></i>
                         <p class="mb-4">"My readers' engagement tripled within three months of switching our main cover art to an InkNest illustration. The visual depth is unmatched."</p>
-                        <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center mt-auto">
                             <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100"
                                 class="rounded-circle me-3" style="width: 50px; height: 50px;">
                             <div>
@@ -472,10 +531,10 @@
                     </div>
                 </div>
                 <div class="col-lg-4">
-                    <div class="testimonial-card">
+                    <div class="testimonial-card h-100 d-flex flex-column">
                         <i class="bi bi-quote quote-icon"></i>
                         <p class="mb-4">"They don't just paint; they analyze the text. Every spot illustration perfectly aligns with our op-ed columns and opinion pages."</p>
-                        <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center mt-auto">
                             <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100"
                                 class="rounded-circle me-3" style="width: 50px; height: 50px;">
                             <div>
@@ -486,10 +545,10 @@
                     </div>
                 </div>
                 <div class="col-lg-4">
-                    <div class="testimonial-card">
+                    <div class="testimonial-card h-100 d-flex flex-column">
                         <i class="bi bi-quote quote-icon"></i>
                         <p class="mb-4">"The collaboration dashboard was seamless. From initial pencil sketch to final color print, the process was completely professional."</p>
-                        <div class="d-flex align-items-center">
+                        <div class="d-flex align-items-center mt-auto">
                             <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100"
                                 class="rounded-circle me-3" style="width: 50px; height: 50px;">
                             <div>
